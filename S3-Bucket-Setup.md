@@ -18,13 +18,17 @@ The Amazon S3 bucket for this project was created and configured using the AWS A
 
 The AWS Management Console was opened from the AWS Academy Learner Lab.
 
-![AWS Academy Learner Lab console](<img width="892" height="457" alt="image" src="https://github.com/user-attachments/assets/13a36078-2e7d-48c1-9a09-aea9a55db5c1" />)
+AWS Academy Learner Lab console:
+
+<img width="892" height="457" alt="image" src="https://github.com/user-attachments/assets/13a36078-2e7d-48c1-9a09-aea9a55db5c1" />
 
 ## Creating the S3 Bucket
 
 An S3 bucket was created in the AWS Management Console for storing the project files.
 
-![Created S3 bucket](<img width="891" height="451" alt="image" src="https://github.com/user-attachments/assets/c8bc1ddd-0e6a-41b7-995a-4f9d11e0d84c" />)
+Created S3 bucket:
+
+<img width="891" height="451" alt="image" src="https://github.com/user-attachments/assets/c8bc1ddd-0e6a-41b7-995a-4f9d11e0d84c"/>
 
 The bucket name and AWS Region are shown in the screenshot above.
 
@@ -42,11 +46,13 @@ npm run build
 
 The completed website files were uploaded to the S3 bucket.
 
-![Uploaded project files](<img width="887" height="450" alt="image" src="https://github.com/user-attachments/assets/4335fdb6-c1ee-41a2-bf46-7ae115dba6dd" />)
+Uploaded project files:
+
+<img width="887" height="450" alt="image" src="https://github.com/user-attachments/assets/4335fdb6-c1ee-41a2-bf46-7ae115dba6dd" />
 
 <img width="896" height="447" alt="image" src="https://github.com/user-attachments/assets/a0c7873b-9e49-45ee-8ca0-e0440ed53194" />
 
-The following screenshot shows the files and folders Successfully uploaded inside the S3 bucket.
+The following screenshot shows the files and folders successfully uploaded inside the S3 bucket.
 
 <img width="892" height="447" alt="image" src="https://github.com/user-attachments/assets/83f2d270-7091-49c2-83b2-cc4652b7bf00" />
 
@@ -71,7 +77,7 @@ npm run build
 
 The following screenshot shows the files and folders currently stored inside the S3 bucket.
 
-![S3 bucket contents](<img width="892" height="447" alt="image" src="https://github.com/user-attachments/assets/16a5e025-763b-4615-af9f-4f79bcca6a3a" />)
+<img width="892" height="447" alt="image" src="https://github.com/user-attachments/assets/16a5e025-763b-4615-af9f-4f79bcca6a3a" />
 
 ## Static Website Hosting Configuration
 
@@ -79,7 +85,7 @@ Static website hosting was enabled for the S3 bucket through the AWS Management 
 
 The hosting type was set to **Host a static website**, and `index.html` was entered as the index document.
 
-![S3 static website hosting configuration](<img width="900" height="452" alt="image" src="https://github.com/user-attachments/assets/99b2d523-07ee-4b98-9aef-8ef8f38f60c3" />)
+<img width="900" height="452" alt="image" src="https://github.com/user-attachments/assets/99b2d523-07ee-4b98-9aef-8ef8f38f60c3" />
 
 The static website hosting configuration allows the uploaded project files to be served as a website from the Amazon S3 bucket.
 
@@ -93,7 +99,9 @@ The bucket properties show:
 - Hosting type: **Bucket hosting**
 - Requester pays: **Disabled**
 
-![S3 static website endpoint](<img width="896" height="460" alt="image" src="https://github.com/user-attachments/assets/cc39dff9-6c65-40d2-8a48-b602e43043fa" />)
+S3 static website endpoint:
+
+<img width="896" height="460" alt="image" src="https://github.com/user-attachments/assets/cc39dff9-6c65-40d2-8a48-b602e43043fa" />
 
 The website can be accessed through the following S3 website endpoint:
 
