@@ -2,13 +2,22 @@
 
 Welcome to the GitHub Wiki documentation for Project 1 Part 3.
 
-This project documents the setup of an Amazon S3 bucket and the uploading of the completed website files. It also includes a YouTube demonstration of the project.
+- **Group Members:**
+  - Prachee Patil
+  - Varsha Anand
+  - Vinanti Pansari
+- **Course:** MS Computer Science - Web Systems
+- **Project:** Fitcheck Project 1 Part 2
 
 ## Project Links
 
 - [Open the deployed website](http://fitcheck-project1-s3.s3-website-us-east-1.amazonaws.com/)
 - [Open the GitHub source repository](https://github.com/pracheepatil/Fitcheck-Project1-Part3)
 - [Watch the YouTube demonstration](PASTE-YOUR-YOUTUBE-LINK-HERE)
+
+## Project Description
+
+This project documents the setup of an Amazon S3 bucket and the uploading of the completed website files. It also includes a YouTube demonstration of the project.
 
 ## Wiki Pages
 
