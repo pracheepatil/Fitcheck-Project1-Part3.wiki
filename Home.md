@@ -1,4 +1,4 @@
-# Home
+# Project 1 Part 3
 
 Welcome to the GitHub Wiki documentation for Project 1 Part 3.
 
