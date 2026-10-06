@@ -6,7 +6,7 @@ The following video demonstrates the completed Part 3 project and the Amazon S3 
 
 ## Video
 
-[Watch the Project 1 Part 3 YouTube Video](PASTE-YOUR-YOUTUBE-LINK-HERE)
+[Watch the Project 1 Part 3 YouTube Video](https://www.youtube.com/watch?v=NIlzo8kH9iI)
 
 ## Video Demonstration
 
