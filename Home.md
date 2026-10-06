@@ -4,7 +4,7 @@ Welcome to the GitHub Wiki documentation for Project 1 Part 3.
 
 - **Group Members:**
   - Prachee Patil
-  - Varsha Anand
+  - Varsha Vinod
   - Vinanti Pansari
 - **Course:** MS Computer Science - Web Systems
 - **Project:** Fitcheck Project 1 Part 3
